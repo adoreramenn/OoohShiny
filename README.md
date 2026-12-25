@@ -15,7 +15,7 @@ want more? put the item's ID in `parts.json`.
 ## install
 extract into your SPT 5.0 folder, restart the server, go shopping.
 
-**DISCLAIMER: vibecoded slop**, like everything else i've got. hasn't been confirmed in game yet.
+**DISCLAIMER: vibecoded slop**, like everything else i've got.
 
 ## license
 [GPL-3.0](LICENSE), copyright (C) 2026 adoreramenn.
