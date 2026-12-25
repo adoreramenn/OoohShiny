@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <AssemblyName>OoohShiny</AssemblyName>
+    <RootNamespace>OoohShiny</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <EnableDefaultContentItems>false</EnableDefaultContentItems>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <SPTPath Condition="'$(SPTPath)' == ''">D:\spt5</SPTPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(SPTPath)/SPT_Runtime/SPTarkov.*.dll;$(SPTPath)/SPT_Runtime/SemanticVersioning.dll;$(SPTPath)/SPT_Runtime/0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>
